@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Pedido.Application/Pedido.Application.csproj" />
+  <Project Path="Pedido.Infrastructure/Pedido.Infrastructure.csproj" />
+  <Project Path="Pedido.Tests/Pedido.Tests.csproj" Id="2160a496-0407-4d1c-946c-bdff8de04f6d" />
+  <Project Path="PedidoApi/PedidoApi.csproj" />
+  <Project Path="PedidoDesktop/PedidoDesktop.vbproj" />
+  <Project Path="Pedidos.Domain/Pedido.Domain.csproj" />
+</Solution>
