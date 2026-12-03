@@ -79,5 +79,28 @@ public class PedidoTests
         Assert.Throws<InvalidOperationException>(acao);
     }
 
+    [Fact]
+    public void CancelarPedido_PedidoPendente_DeveAlterarStatusParaCancelado()
+    {
+        //Arange
+        var pedido = new PedidoEntity("Rafael Iuri", 150m);
 
+        //Act
+        pedido.Cancelar();
+
+        //Assert
+        Assert.Equal(StatusPedido.Cancelado, pedido.Status);
+    }
+
+    [Fact]
+    public void CancelarPedido_JaCancelado_DeveLancarExcecao()
+    {
+        //Arrange
+        var pedido = new PedidoEntity("Rafael Iuri", 150m);
+        pedido.Cancelar();
+        //Act
+        var acao = () => pedido.Cancelar();
+        //Assert
+        Assert.Throws<InvalidOperationException>(acao);
+    }
 }
